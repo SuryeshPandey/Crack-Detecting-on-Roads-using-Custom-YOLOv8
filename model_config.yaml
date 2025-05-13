@@ -1,0 +1,20 @@
+model:
+  backbone: yolopv2
+  input_size: 640  # Standard YOLO input size
+  num_classes: 1   # We only detect "crack"
+  anchors:
+    - [490, 192]
+    - [64, 50]
+    - [230, 63]
+    - [151, 196]
+    - [159, 499]
+
+
+modules:
+  use_gcc3: true
+  use_sgam: true
+  use_coord_attn: true
+  use_decoupled_head: true
+
+loss:
+  type: mpciou

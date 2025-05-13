@@ -1,0 +1,20 @@
+dataset:
+  train_path: data/rdd2022_train_small.txt
+  val_path: data/rdd2022_val_small.txt
+  test_path: data/rdd2022_test.txt  # test can remain full for now
+
+training:
+  epochs: 150
+  batch_size: 16
+  image_size: 640
+  lr: 0.001
+  optimizer: adam
+  scheduler: cosine
+  warmup_epochs: 3
+  weight_decay: 0.0005
+  save_interval: 1
+
+logging:
+  checkpoint_dir: checkpoints/
+  log_interval: 10
+  save_interval: 1

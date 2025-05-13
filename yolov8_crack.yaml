@@ -1,0 +1,7 @@
+path: F:/crack_detection_yolopv2/data/raw/rdd2022/datasets
+
+train: train/images
+val: val/images
+
+names:
+  0: crack

@@ -1,0 +1,26 @@
+# Core Deep Learning
+torch>=1.13.0
+torchvision>=0.14.0
+
+# Data Processing
+numpy
+pandas
+opencv-python
+pillow
+scikit-learn
+
+# Data Loading & Augmentation
+albumentations
+matplotlib
+tqdm
+pyyaml
+
+# YOLO Format / COCO helpers
+pycocotools
+
+# Visualization
+seaborn
+termcolor
+
+# Optional (monitoring & logging)
+tensorboard
