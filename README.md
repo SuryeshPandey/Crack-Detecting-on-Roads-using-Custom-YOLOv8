@@ -18,9 +18,9 @@
 
 <table>
 <tr>
-<td align="center"><img src="roadcrack_samples/0ea1181e-dfc3-425d-95fd-3c4581510575%202.JPG" width="250"/><br><sub><b>Tight longitudinal crack · P:0.75</b></sub></td>
-<td align="center"><img src="roadcrack_samples/f2d4d658-9348-485d-8751-3e47929e8b1a%202.JPG" width="250"/><br><sub><b>Faint transverse crack · P:0.79</b></sub></td>
-<td align="center"><img src="roadcrack_samples/9e980398-a1af-4186-b5a0-c7b312a7ffd4%202.JPG" width="250"/><br><sub><b>Complex multi-crack · P:0.77</b></sub></td>
+<td align="center"><img src="roadcrack_samples/0ea1181e-dfc3-425d-95fd-3c4581510575.JPG" width="250"/><br><sub><b>Tight longitudinal crack · P:0.75</b></sub></td>
+<td align="center"><img src="roadcrack_samples/f2d4d658-9348-485d-8751-3e47929e8b1a.JPG" width="250"/><br><sub><b>Faint transverse crack · P:0.79</b></sub></td>
+<td align="center"><img src="roadcrack_samples/9e980398-a1af-4186-b5a0-c7b312a7ffd4.JPG" width="250"/><br><sub><b>Complex multi-crack · P:0.77</b></sub></td>
 </tr>
 </table>
 

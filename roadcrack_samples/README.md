@@ -32,34 +32,34 @@ When a green box sits tightly on top of a red box, the model nailed both the **l
 <table>
 <tr>
 <td align="center" width="33%">
-<img src="0ea1181e-dfc3-425d-95fd-3c4581510575%202.JPG" width="300"/><br>
+<img src="0ea1181e-dfc3-425d-95fd-3c4581510575.JPG" width="300"/><br>
 <b>Pinpoint longitudinal crack</b><br>
 <sub>P:0.75 — the prediction wraps the thin vertical crack almost exactly onto the ground truth.</sub>
 </td>
 <td align="center" width="33%">
-<img src="f2d4d658-9348-485d-8751-3e47929e8b1a%202.JPG" width="300"/><br>
+<img src="f2d4d658-9348-485d-8751-3e47929e8b1a.JPG" width="300"/><br>
 <b>Faint hairline on smooth asphalt</b><br>
 <sub>P:0.79 — a low-contrast transverse crack most models miss, caught cleanly.</sub>
 </td>
 <td align="center" width="33%">
-<img src="9e980398-a1af-4186-b5a0-c7b312a7ffd4%202.JPG" width="300"/><br>
+<img src="9e980398-a1af-4186-b5a0-c7b312a7ffd4.JPG" width="300"/><br>
 <b>Intersecting damage</b><br>
 <sub>P:0.77 — separates the longitudinal run from the transverse branch.</sub>
 </td>
 </tr>
 <tr>
 <td align="center" width="33%">
-<img src="344d04ca-00e9-42ec-b2e2-fe73daf4aacd%202.JPG" width="300"/><br>
+<img src="344d04ca-00e9-42ec-b2e2-fe73daf4aacd.JPG" width="300"/><br>
 <b>Long crack on a footpath</b><br>
 <sub>Tracks the full length of the crack along the pavement.</sub>
 </td>
 <td align="center" width="33%">
-<img src="d107b805-a2e6-4774-82d7-b8f8e76581e6%202.JPG" width="300"/><br>
+<img src="d107b805-a2e6-4774-82d7-b8f8e76581e6.JPG" width="300"/><br>
 <b>Edge crack beside foliage</b><br>
 <sub>P:0.53 — finds the pavement-edge crack despite heavy green distraction.</sub>
 </td>
 <td align="center" width="33%">
-<img src="8406ea08-540c-492c-9411-bcc9b838a90e%202.JPG" width="300"/><br>
+<img src="8406ea08-540c-492c-9411-bcc9b838a90e.JPG" width="300"/><br>
 <b>Alligator / mesh cracking</b><br>
 <sub>Flags widespread surface cracking even with a rider occluding the frame.</sub>
 </td>
