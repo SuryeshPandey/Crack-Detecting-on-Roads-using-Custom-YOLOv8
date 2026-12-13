@@ -212,6 +212,55 @@ Highlights from the samples:
 | Multiple intersecting cracks | **0.77** | Separates longitudinal + transverse damage |
 | Crack beside heavy vegetation | **0.53** | Finds the pavement edge crack despite distracting foliage |
 
+### 🖼️ Full Prediction Gallery
+
+<sub>🟩 <b>Green</b> = model prediction (with confidence) &nbsp;•&nbsp; 🟥 <b>Red</b> = ground truth &nbsp;•&nbsp; all 28 held-out RDD2022 validation samples</sub>
+
+<table>
+<tr>
+<td><img src="roadcrack_samples/0ea1181e-dfc3-425d-95fd-3c4581510575.JPG" width="210"/></td>
+<td><img src="roadcrack_samples/18e2d1dc-d5c5-41ae-ac62-5f916254c42a.JPG" width="210"/></td>
+<td><img src="roadcrack_samples/1e619309-b466-4556-9998-0b773dde8f0b.JPG" width="210"/></td>
+<td><img src="roadcrack_samples/231dfe22-16e0-4797-9825-ec130b01f213.JPG" width="210"/></td>
+</tr>
+<tr>
+<td><img src="roadcrack_samples/23d27492-70c9-4e5d-b30d-08b8e14fdfb2.JPG" width="210"/></td>
+<td><img src="roadcrack_samples/26f0f0c6-4106-44e8-a058-96bb8da4217e.JPG" width="210"/></td>
+<td><img src="roadcrack_samples/2b6c9666-c1b1-4e3f-847f-423e559c7ce8.JPG" width="210"/></td>
+<td><img src="roadcrack_samples/2d7e9108-44fc-4134-b195-7b659361b123.JPG" width="210"/></td>
+</tr>
+<tr>
+<td><img src="roadcrack_samples/344d04ca-00e9-42ec-b2e2-fe73daf4aacd.JPG" width="210"/></td>
+<td><img src="roadcrack_samples/40731866-dfcd-46d5-bd7e-903bd80e6244.JPG" width="210"/></td>
+<td><img src="roadcrack_samples/54c5c36e-cef8-4985-9384-7d3bbe0f0d24.JPG" width="210"/></td>
+<td><img src="roadcrack_samples/72f4dcb8-208e-4fd4-9495-761094778f4a.JPG" width="210"/></td>
+</tr>
+<tr>
+<td><img src="roadcrack_samples/77d01b45-99a5-4095-9ec6-c2668561377b.JPG" width="210"/></td>
+<td><img src="roadcrack_samples/8406ea08-540c-492c-9411-bcc9b838a90e.JPG" width="210"/></td>
+<td><img src="roadcrack_samples/90af77c6-047d-42f3-9bf9-ad9b5f6e4558.JPG" width="210"/></td>
+<td><img src="roadcrack_samples/9e980398-a1af-4186-b5a0-c7b312a7ffd4.JPG" width="210"/></td>
+</tr>
+<tr>
+<td><img src="roadcrack_samples/9f197188-0f68-44c8-916a-5a8adcea730c.JPG" width="210"/></td>
+<td><img src="roadcrack_samples/b4dbc1b7-a3e2-4c8c-bc3f-666a0fae8f41.JPG" width="210"/></td>
+<td><img src="roadcrack_samples/bb6246dd-b6ef-4937-baec-a887797355a7.JPG" width="210"/></td>
+<td><img src="roadcrack_samples/cd223428-b485-43a6-ac9d-a9dce00757a6.JPG" width="210"/></td>
+</tr>
+<tr>
+<td><img src="roadcrack_samples/ceb23f5c-6eca-480b-9527-b65bbd84ac15.JPG" width="210"/></td>
+<td><img src="roadcrack_samples/d107b805-a2e6-4774-82d7-b8f8e76581e6.JPG" width="210"/></td>
+<td><img src="roadcrack_samples/d5f59f60-9b80-4820-ab92-f1597600f9a6.JPG" width="210"/></td>
+<td><img src="roadcrack_samples/e00ea517-97f1-4ea4-9469-0fa43ea2e2d5.JPG" width="210"/></td>
+</tr>
+<tr>
+<td><img src="roadcrack_samples/e1683b83-52dc-49fe-899a-63e909754108.JPG" width="210"/></td>
+<td><img src="roadcrack_samples/f2d4d658-9348-485d-8751-3e47929e8b1a.JPG" width="210"/></td>
+<td><img src="roadcrack_samples/f7784b63-2c18-42df-9bee-b67bd348508b.JPG" width="210"/></td>
+<td><img src="roadcrack_samples/fd85cef1-589c-4efc-8e60-22a39892abff.JPG" width="210"/></td>
+</tr>
+</table>
+
 > 📈 **Quantitative metrics** (mAP@0.5 / Precision / Recall across epochs) are produced by `evaluate_model.py`. Drop your numbers here after a full training run.
 
 ---
